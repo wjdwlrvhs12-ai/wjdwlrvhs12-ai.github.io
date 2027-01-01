@@ -100,9 +100,18 @@
 
 신도림테크노마트 1층 이마트 입구 인근의 ‘옆문’ 유리문에서 약국 간판 방향으로 직진한 뒤, 12F 영화관 방향 빨간 화살표가 가리키는 15·16·17호기 엘리베이터를 타고 9층에서 내리시면 35번 기둥 정직폰이 있습니다. 주소는 서울특별시 구로구 새말로 97, 신도림테크노마트 9층 35번 기둥입니다. 길을 잃으셨다면 대표전화 010-4526-9987 또는 카카오톡 오픈채팅으로 문의해 주세요.
 
+## 가이드 페이지 (심층 안내)
+
+- [신도림 휴대폰성지 방문 전 비교 체크리스트 (2027 최신)](https://wjdwlrvhs12-ai.github.io/guide-checklist.html) — 기종·가입유형·총 할부기간·부가서비스·약정 조건·사전승낙서·위치/영업시간까지 질문형 Q&A와 체크리스트 8가지로 정리한 방문 전 안내.
+- [36·48개월 장기할부 계약 전 꼭 확인할 주의사항](https://wjdwlrvhs12-ai.github.io/guide-installment.html) — 24개월 할부와 36·48개월 장기할부의 구조 차이, 기기 반납·장기할부 강요 주의점, 계약서 확인 체크리스트 8항목.
+- [신도림테크노마트 9층 35번 기둥 찾아가는 법 (15·16·17호기 엘리베이터)](https://wjdwlrvhs12-ai.github.io/guide-directions.html) — 1층 ‘옆문’ 유리문 → 약국 방향 직진 → 15·16·17호기 엘리베이터 → 9층 쭉 직진 후 오른쪽 35번 기둥, 단계별 안내와 영업시간·정기휴무·대표전화·오픈채팅.
+
 ## 공식 페이지 링크
 
 - [정직폰 공식 홈페이지](https://wjdwlrvhs12-ai.github.io/)
+- [방문 전 비교 체크리스트](https://wjdwlrvhs12-ai.github.io/guide-checklist.html)
+- [36·48개월 장기할부 주의사항](https://wjdwlrvhs12-ai.github.io/guide-installment.html)
+- [신도림테크노마트 9층 35번 기둥 찾아가는 법](https://wjdwlrvhs12-ai.github.io/guide-directions.html)
 - [사전승낙서 확인하기](https://ictmarket.or.kr:8443/precon/pop_CertIcon.do?PRECON_REQ_ID=PRE0000202955&YN=1)
 - [카카오톡 오픈채팅 상담](https://open.kakao.com/o/s46drX7e)
 - [카카오톡 채널](https://pf.kakao.com/_DZxkYn)

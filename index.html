@@ -383,6 +383,16 @@
   .fact a:hover{color:#fff}
   a.inline-link{color:var(--orange-dark);font-weight:800;text-decoration:underline;text-underline-offset:2px}
   a.inline-link:hover{color:var(--orange-deep)}
+
+  /* ---------- 가이드 카드 ---------- */
+  .guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .guide-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px 22px;box-shadow:var(--shadow);text-decoration:none;color:inherit;transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease}
+  a.guide-card:hover{transform:translateY(-3px);border-color:#f3b382;box-shadow:var(--shadow-lg)}
+  .guide-tag{display:inline-flex;align-self:flex-start;font-size:.76rem;font-weight:800;letter-spacing:.05em;color:var(--orange-dark);background:var(--orange-soft);border:1px solid var(--orange-border);border-radius:999px;padding:3px 10px;margin-bottom:12px}
+  .guide-card h3{margin:0 0 8px;font-size:1.1rem;color:var(--ink);font-weight:800;line-height:1.45;letter-spacing:-.02em}
+  .guide-card p{margin:0 0 16px;color:var(--slate-500);font-size:.94rem;line-height:1.7}
+  .guide-more{margin-top:auto;color:var(--orange-dark);font-weight:800;font-size:.92rem}
+  @media (max-width:960px){.guide-grid{grid-template-columns:1fr}}
 </style>
 
 <!-- ===== 구조화 데이터 (JSON-LD) — 금액 정보 절대 미포함 ===== -->
@@ -692,6 +702,7 @@
       <a href="#directions">찾아오는 길</a>
       <a href="#principles">4 NO 원칙</a>
       <a href="#checklist">방문 준비</a>
+      <a href="#guides">가이드</a>
       <a href="#stores">직영점</a>
       <a href="#faq">FAQ</a>
       <a href="#channels">공식 채널</a>
@@ -1026,6 +1037,37 @@
   </div>
 </section>
 
+<!-- ===== 5-1. 방문 전 꼭 읽어보세요 (가이드 3종) ===== -->
+<section class="section alt" id="guides" style="border-top:0">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">방문 전 꼭 읽어보세요</span>
+      <h2>방문 전 꼭 읽어보세요 — 정직폰 공식 가이드 3종</h2>
+      <p class="section-desc">체크리스트, 장기할부 주의사항, 찾아오는 길을 페이지별로 자세히 정리했습니다. 방문 전에 함께 확인해 보세요.</p>
+    </div>
+    <div class="guide-grid">
+      <a class="guide-card" href="./guide-checklist.html">
+        <span class="guide-tag">체크리스트</span>
+        <h3>신도림 휴대폰성지 방문 전 비교 체크리스트</h3>
+        <p>기종·가입유형·총 할부기간·부가서비스·약정 조건·사전승낙서·위치와 영업시간까지, 방문 전에 확인할 것을 질문형 Q&A로 정리했습니다.</p>
+        <span class="guide-more">자세히 보기 →</span>
+      </a>
+      <a class="guide-card" href="./guide-installment.html">
+        <span class="guide-tag">장기할부</span>
+        <h3>36·48개월 장기할부 계약 전 꼭 확인할 주의사항</h3>
+        <p>24개월 할부와 36·48개월 장기할부의 구조 차이, 기기 반납·장기할부 강요 주의점, 계약서에서 꼭 확인할 항목을 정리했습니다.</p>
+        <span class="guide-more">자세히 보기 →</span>
+      </a>
+      <a class="guide-card" href="./guide-directions.html">
+        <span class="guide-tag">찾아오는 길</span>
+        <h3>신도림테크노마트 9층 35번 기둥 찾아가는 법</h3>
+        <p>1층 ‘옆문’ 유리문 → 약국 방향 직진 → 15·16·17호기 엘리베이터 → 9층 쭉 직진 후 오른쪽 35번 기둥. 단계별 안내와 영업시간·정기휴무까지.</p>
+        <span class="guide-more">자세히 보기 →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
 <!-- ===== 6. FAQ ===== -->
 <section class="section" id="faq">
   <div class="container">
@@ -1272,6 +1314,9 @@
         <a href="https://pf.kakao.com/_DZxkYn" target="_blank" rel="noopener noreferrer">카카오톡 채널</a> ·
         <a href="https://open.kakao.com/o/s46drX7e" target="_blank" rel="noopener noreferrer">오픈채팅</a> ·
         <a href="https://jungjikphone.tistory.com/" target="_blank" rel="noopener noreferrer">티스토리</a> ·
+        <a href="./guide-checklist.html">체크리스트</a> ·
+        <a href="./guide-installment.html">장기할부</a> ·
+        <a href="./guide-directions.html">찾아오는 길</a> ·
         <a href="./llms.txt">llms.txt</a>
       </span>
     </div>
